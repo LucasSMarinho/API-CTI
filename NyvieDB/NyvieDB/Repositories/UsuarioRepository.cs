@@ -48,7 +48,7 @@ namespace NyvieDB.Repositories
         {
             try
             {
-                var usuarioBuscado = _context.Usuarios.Find(idUsuario.ToString())!;
+                var usuarioBuscado = _context.Usuarios.Include(u => u.IdCargoNavigation).Include(u => u.IdDepartamentoNavigation).FirstOrDefault(u => u.IdUsuario == idUsuario.ToString())!;
                 return usuarioBuscado;
             }
             catch (Exception)

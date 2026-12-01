@@ -118,8 +118,7 @@
               "RelativeToolTip": "NyvieDB\\Repositories\\TipoNotificacaoRepository.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAAAswF4AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T16:25:41.929Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T16:25:41.929Z"
             },
             {
               "$type": "Document",
@@ -187,8 +186,8 @@
               "Title": "NotificacaoRepository.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\NotificacaoRepository.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Repositories\\NotificacaoRepository.cs",
-              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\NotificacaoRepository.cs*",
-              "RelativeToolTip": "NyvieDB\\Repositories\\NotificacaoRepository.cs*",
+              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\NotificacaoRepository.cs",
+              "RelativeToolTip": "NyvieDB\\Repositories\\NotificacaoRepository.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAAmwEcAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T12:56:23.974Z",
@@ -216,8 +215,7 @@
               "RelativeToolTip": "NyvieDB\\Repositories\\TicketRepository.cs",
               "ViewState": "AgIAACkAAAAAAAAAAAAiwDgAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T13:50:24.069Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T13:50:24.069Z"
             },
             {
               "$type": "Document",
