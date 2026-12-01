@@ -23,13 +23,13 @@ namespace NyvieDB.Repositories
 
                 if (usuarioUpt != null)
                 {
-                    usuarioUpt.Nome = usuarioAtualizado.Nome == "string" || usuarioAtualizado.Nome == "" ? usuarioUpt.Nome : usuarioAtualizado.Nome;
-                    usuarioUpt.Senha = usuarioAtualizado.Senha == "string" || usuarioAtualizado.Senha == "" ? usuarioUpt.Senha : usuarioAtualizado.Senha;
-                    usuarioUpt.Email = usuarioAtualizado.Email == "string" || usuarioAtualizado.Email == "" ? usuarioUpt.Email : usuarioAtualizado.Email;
-                    usuarioUpt.Telefone = usuarioAtualizado.Telefone == "string" || usuarioAtualizado.Telefone == "" ? usuarioUpt.Telefone : usuarioAtualizado.Telefone;
-                    usuarioUpt.Imagem = usuarioAtualizado.Imagem == "string" || usuarioAtualizado.Imagem == "" ? usuarioUpt.Imagem : usuarioAtualizado.Imagem;
-                    usuarioUpt.IdDepartamento = usuarioAtualizado.IdDepartamento == Guid.Empty ? usuarioUpt.IdDepartamento : usuarioAtualizado.IdDepartamento;
-                    usuarioUpt.IdCargo = usuarioAtualizado.IdCargo == Guid.Empty ? usuarioUpt.IdCargo : usuarioAtualizado.IdCargo;
+                    usuarioUpt.Nome = usuarioAtualizado.Nome == "string" || usuarioAtualizado.Nome == ""  || usuarioAtualizado.Nome == null ? usuarioUpt.Nome : usuarioAtualizado.Nome;
+                    usuarioUpt.Senha = usuarioAtualizado.Senha == "string" || usuarioAtualizado.Senha == "" || usuarioAtualizado.Senha == null ? usuarioUpt.Senha : usuarioAtualizado.Senha;
+                    usuarioUpt.Email = usuarioAtualizado.Email == "string" || usuarioAtualizado.Email == "" || usuarioAtualizado.Email == null ? usuarioUpt.Email : usuarioAtualizado.Email;
+                    usuarioUpt.Telefone = usuarioAtualizado.Telefone == "string" || usuarioAtualizado.Telefone == "" || usuarioAtualizado.Telefone == null ? usuarioUpt.Telefone : usuarioAtualizado.Telefone;
+                    usuarioUpt.Imagem = usuarioAtualizado.Imagem == "string" || usuarioAtualizado.Imagem == "" || usuarioAtualizado.Imagem == null ? usuarioUpt.Imagem : usuarioAtualizado.Imagem;
+                    usuarioUpt.IdDepartamento = usuarioAtualizado.IdDepartamento == Guid.Empty ?usuarioUpt.IdDepartamento :usuarioAtualizado.IdDepartamento;
+                    usuarioUpt.IdCargo = usuarioAtualizado.IdCargo == Guid.Empty ?usuarioUpt.IdCargo :usuarioAtualizado.IdCargo;
 
 
 

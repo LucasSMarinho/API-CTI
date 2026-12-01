@@ -7,6 +7,22 @@
       "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\dto\\usuariodtoupt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\dto\\usuariodtoupt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\repositories\\notificacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\repositories\\notificacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -17,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\dto\\notificacaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\dto\\notificacaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -45,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\controllers\\notificacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\controllers\\notificacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\models\\tiponotificacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -83,10 +91,6 @@
       "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\bdcontext\\nyviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\dto\\usuariodtoupt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\dto\\usuariodtoupt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|c:\\users\\45193262813\\desktop\\cti\\api cti\\nyviedb\\nyviedb\\controllers\\cargocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9FA334CD-40D2-354F-B16B-7087B8E57008}|NyvieDB\\NyvieDB.csproj|solutionrelative:nyviedb\\controllers\\cargocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -102,35 +106,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IUsuarioRepository.cs",
-              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Interfaces\\IUsuarioRepository.cs",
-              "RelativeDocumentMoniker": "NyvieDB\\Interfaces\\IUsuarioRepository.cs",
-              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Interfaces\\IUsuarioRepository.cs",
-              "RelativeToolTip": "NyvieDB\\Interfaces\\IUsuarioRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T12:49:17.551Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "NotificacaoRepository.cs",
-              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\NotificacaoRepository.cs",
-              "RelativeDocumentMoniker": "NyvieDB\\Repositories\\NotificacaoRepository.cs",
-              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\NotificacaoRepository.cs",
-              "RelativeToolTip": "NyvieDB\\Repositories\\NotificacaoRepository.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAmwEcAAABLAAAAAAAAAA==",
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "NyvieDB\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "NyvieDB\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwB8AAABmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T12:56:23.974Z"
+              "WhenOpened": "2026-12-01T14:34:32.365Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "TicketDTO.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\DTO\\TicketDTO.cs",
               "RelativeDocumentMoniker": "NyvieDB\\DTO\\TicketDTO.cs",
@@ -142,7 +135,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "TicketRepository.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\TicketRepository.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Repositories\\TicketRepository.cs",
@@ -160,13 +153,14 @@
               "RelativeDocumentMoniker": "NyvieDB\\Program.cs",
               "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Program.cs",
               "RelativeToolTip": "NyvieDB\\Program.cs",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHgAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAIMAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T16:48:50.643Z"
+              "WhenOpened": "2026-11-05T16:48:50.643Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "NotificacaoDTO.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\DTO\\NotificacaoDTO.cs",
               "RelativeDocumentMoniker": "NyvieDB\\DTO\\NotificacaoDTO.cs",
@@ -184,14 +178,14 @@
               "RelativeDocumentMoniker": "NyvieDB\\Controllers\\UsuarioController.cs",
               "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Controllers\\UsuarioController.cs",
               "RelativeToolTip": "NyvieDB\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAAIUAAAAAAAAAAADwv5QAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAYwIYAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-10T17:35:55.746Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "TicketController.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Controllers\\TicketController.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Controllers\\TicketController.cs",
@@ -203,7 +197,57 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 3,
+              "Title": "UsuarioDTOUpt.cs",
+              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\DTO\\UsuarioDTOUpt.cs",
+              "RelativeDocumentMoniker": "NyvieDB\\DTO\\UsuarioDTOUpt.cs",
+              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\DTO\\UsuarioDTOUpt.cs",
+              "RelativeToolTip": "NyvieDB\\DTO\\UsuarioDTOUpt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T19:45:33.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "NyvieDB\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\Usuario.cs",
+              "RelativeToolTip": "NyvieDB\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwBsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T13:54:23.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotificacaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\NotificacaoRepository.cs",
+              "RelativeDocumentMoniker": "NyvieDB\\Repositories\\NotificacaoRepository.cs",
+              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\NotificacaoRepository.cs",
+              "RelativeToolTip": "NyvieDB\\Repositories\\NotificacaoRepository.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwEcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:56:23.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "NyvieDB\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "NyvieDB\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:49:17.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
               "Title": "CargoRepository.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\CargoRepository.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Repositories\\CargoRepository.cs",
@@ -215,7 +259,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "NotificacaoController.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Controllers\\NotificacaoController.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Controllers\\NotificacaoController.cs",
@@ -227,7 +271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "TipoNotificacaoRepository.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Repositories\\TipoNotificacaoRepository.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Repositories\\TipoNotificacaoRepository.cs",
@@ -239,7 +283,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "INotificacaoRepository.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Interfaces\\INotificacaoRepository.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Interfaces\\INotificacaoRepository.cs",
@@ -251,7 +295,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "Cliente.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\Cliente.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Models\\Cliente.cs",
@@ -263,7 +307,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "TipoNotificacao.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\TipoNotificacao.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Models\\TipoNotificacao.cs",
@@ -275,19 +319,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\Usuario.cs",
-              "RelativeDocumentMoniker": "NyvieDB\\Models\\Usuario.cs",
-              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\Usuario.cs",
-              "RelativeToolTip": "NyvieDB\\Models\\Usuario.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAywDYAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T13:54:23.637Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "Departamento.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\Departamento.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Models\\Departamento.cs",
@@ -299,7 +331,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "Cargo.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\Cargo.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Models\\Cargo.cs",
@@ -311,7 +343,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "Prioridade.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\Prioridade.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Models\\Prioridade.cs",
@@ -323,7 +355,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "StatusTicket.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Models\\StatusTicket.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Models\\StatusTicket.cs",
@@ -335,7 +367,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "NyvieContext.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\BdContext\\NyvieContext.cs",
               "RelativeDocumentMoniker": "NyvieDB\\BdContext\\NyvieContext.cs",
@@ -347,7 +379,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "TicketDTOUpt.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\DTO\\TicketDTOUpt.cs",
               "RelativeDocumentMoniker": "NyvieDB\\DTO\\TicketDTOUpt.cs",
@@ -359,7 +391,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "CargoController.cs",
               "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Controllers\\CargoController.cs",
               "RelativeDocumentMoniker": "NyvieDB\\Controllers\\CargoController.cs",
@@ -368,18 +400,6 @@
               "ViewState": "AgIAAFAAAAAAAAAAAAAswBwAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-10T17:13:22.2Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "UsuarioDTOUpt.cs",
-              "DocumentMoniker": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\DTO\\UsuarioDTOUpt.cs",
-              "RelativeDocumentMoniker": "NyvieDB\\DTO\\UsuarioDTOUpt.cs",
-              "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\DTO\\UsuarioDTOUpt.cs",
-              "RelativeToolTip": "NyvieDB\\DTO\\UsuarioDTOUpt.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T19:45:33.1Z"
             }
           ]
         }

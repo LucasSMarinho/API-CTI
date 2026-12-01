@@ -140,13 +140,25 @@ namespace NyvieDB.Controllers
 
 
 
-            usuarioBuscado.Nome = usuario.Nome!;
-            usuarioBuscado.Senha = usuario.Senha!;
-            usuarioBuscado.Email = usuario.Email!;
-            usuarioBuscado.Telefone = usuario.Telefone;
-            usuarioBuscado.IdDepartamento = usuario.IdDepartamento;
-            usuarioBuscado.IdCargo = usuario.IdCargo;
-            
+            if (!string.IsNullOrEmpty(usuario.Nome))
+                usuarioBuscado.Nome = usuario.Nome;
+
+            if (!string.IsNullOrEmpty(usuario.Email))
+                usuarioBuscado.Email = usuario.Email;
+
+            if (!string.IsNullOrEmpty(usuario.Senha))
+                usuarioBuscado.Senha = usuario.Senha;
+
+            if (!string.IsNullOrEmpty(usuario.Telefone))
+                usuarioBuscado.Telefone = usuario.Telefone;
+
+
+            if (usuario.IdDepartamento != Guid.Empty)
+                usuarioBuscado.IdDepartamento = usuario.IdDepartamento;
+
+            if (usuario.IdCargo != Guid.Empty)
+                usuarioBuscado.IdCargo = usuario.IdCargo;
+
 
             try
             {
