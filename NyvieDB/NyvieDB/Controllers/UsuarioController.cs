@@ -143,6 +143,10 @@ namespace NyvieDB.Controllers
             usuarioBuscado.Nome = usuario.Nome!;
             usuarioBuscado.Senha = usuario.Senha!;
             usuarioBuscado.Email = usuario.Email!;
+            usuarioBuscado.Telefone = usuario.Telefone;
+            usuarioBuscado.IdDepartamento = usuario.IdDepartamento;
+            usuarioBuscado.IdCargo = usuario.IdCargo;
+            
 
             try
             {

@@ -1239,50 +1239,6 @@
               "type": "string",
               "format": "uuid"
             }
-          },
-          {
-            "name": "Nome",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Email",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Senha",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Telefone",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "IdDepartamento",
-            "in": "query",
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          },
-          {
-            "name": "IdCargo",
-            "in": "query",
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
           }
         ],
         "requestBody": {
@@ -1291,14 +1247,52 @@
               "schema": {
                 "type": "object",
                 "properties": {
+                  "Nome": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "Senha": {
+                    "type": "string"
+                  },
+                  "Telefone": {
+                    "type": "string"
+                  },
                   "Imagem": {
                     "type": "string",
                     "format": "binary"
+                  },
+                  "IdDepartamento": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "IdCargo": {
+                    "type": "string",
+                    "format": "uuid"
                   }
                 }
               },
               "encoding": {
+                "Nome": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "Senha": {
+                  "style": "form"
+                },
+                "Telefone": {
+                  "style": "form"
+                },
                 "Imagem": {
+                  "style": "form"
+                },
+                "IdDepartamento": {
+                  "style": "form"
+                },
+                "IdCargo": {
                   "style": "form"
                 }
               }

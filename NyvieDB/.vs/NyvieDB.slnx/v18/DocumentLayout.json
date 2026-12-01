@@ -114,8 +114,7 @@
               "RelativeToolTip": "NyvieDB\\Interfaces\\IUsuarioRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T12:49:17.551Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T12:49:17.551Z"
             },
             {
               "$type": "Document",
@@ -127,8 +126,7 @@
               "RelativeToolTip": "NyvieDB\\Repositories\\NotificacaoRepository.cs",
               "ViewState": "AgIAADwAAAAAAAAAAAAmwEcAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T12:56:23.974Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T12:56:23.974Z"
             },
             {
               "$type": "Document",
@@ -140,8 +138,7 @@
               "RelativeToolTip": "NyvieDB\\DTO\\TicketDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T11:23:17.339Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T11:23:17.339Z"
             },
             {
               "$type": "Document",
@@ -153,8 +150,7 @@
               "RelativeToolTip": "NyvieDB\\Repositories\\TicketRepository.cs",
               "ViewState": "AgIAACkAAAAAAAAAAAAiwDgAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T13:50:24.069Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T13:50:24.069Z"
             },
             {
               "$type": "Document",
@@ -166,8 +162,7 @@
               "RelativeToolTip": "NyvieDB\\Program.cs",
               "ViewState": "AgIAAGkAAAAAAAAAAAAAAHgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T16:48:50.643Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T16:48:50.643Z"
             },
             {
               "$type": "Document",
@@ -179,8 +174,7 @@
               "RelativeToolTip": "NyvieDB\\DTO\\NotificacaoDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T12:12:13.608Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T12:12:13.608Z"
             },
             {
               "$type": "Document",
@@ -190,7 +184,7 @@
               "RelativeDocumentMoniker": "NyvieDB\\Controllers\\UsuarioController.cs",
               "ToolTip": "C:\\Users\\45193262813\\Desktop\\CTI\\API CTI\\NyvieDB\\NyvieDB\\Controllers\\UsuarioController.cs",
               "RelativeToolTip": "NyvieDB\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAAHwAAAAAAAAAAADwv5QAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAIUAAAAAAAAAAADwv5QAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-10T17:35:55.746Z",
               "EditorCaption": ""
@@ -205,8 +199,7 @@
               "RelativeToolTip": "NyvieDB\\Controllers\\TicketController.cs",
               "ViewState": "AgIAAF0AAAAAAAAAAAAowHcAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T11:20:31.15Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T11:20:31.15Z"
             },
             {
               "$type": "Document",
