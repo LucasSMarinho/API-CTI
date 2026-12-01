@@ -98,25 +98,60 @@ namespace NyvieDB.Controllers
         }
 
         [HttpPut("{id}")]
-        public IActionResult Put(Guid id, UsuarioDTOUpt usuario)
+        public async Task<IActionResult> Put(Guid id, [FromForm] UsuarioDTOUpt usuario)
         {
+            if (string.IsNullOrEmpty(usuario.Nome))
+                return BadRequest("É obrigatório informar o nome de usuario");
+
+            Usuario usuarioBuscado = _usuarioRepository.BuscarPorId(id);
+
+            if (usuarioBuscado == null)
+                return NotFound("Usuário não encontrado");
+
+            if (usuario.Imagem != null && usuario.Imagem.Length != 0)
+            {
+                var extensao = Path.GetExtension(usuario.Imagem.FileName);
+
+                var nomeArquivo = $"{Guid.NewGuid()}{extensao}";
+
+                var pastaRelativa = "wwwroot/imagens";
+                var caminhoPasta = Path.Combine(Directory.GetCurrentDirectory(), pastaRelativa);
+
+                if (!string.IsNullOrEmpty(usuarioBuscado.Imagem))
+                {
+                    var caminhoAntigo = Path.Combine(caminhoPasta, usuarioBuscado.Imagem);
+
+                    if (System.IO.File.Exists(caminhoAntigo))
+                        System.IO.File.Delete(caminhoAntigo);
+                }
+
+                if (!Directory.Exists(caminhoPasta))
+                    Directory.CreateDirectory(caminhoPasta);
+
+                var caminhoCompleto = Path.Combine(caminhoPasta, nomeArquivo);
+
+                using (var stream = new FileStream(caminhoCompleto, FileMode.Create))
+                {
+                    await usuario.Imagem.CopyToAsync(stream);
+                }
+
+                usuarioBuscado.Imagem = nomeArquivo;
+            }
+
+
+
+            usuarioBuscado.Nome = usuario.Nome!;
+            usuarioBuscado.Senha = usuario.Senha!;
+            usuarioBuscado.Email = usuario.Email!;
+
             try
             {
-                var usuarioAtualizado = new Usuario
-                {
-                    Nome = usuario.Nome!,
-                    Email = usuario.Email!,
-                    Senha = usuario.Senha!,
-                    Telefone = usuario.Telefone,
-                    IdDepartamento = usuario.IdDepartamento,
-                    IdCargo = usuario.IdCargo
-                };
-                _usuarioRepository.AtualizarIdUrl(id, usuarioAtualizado);
-                return Ok(usuarioAtualizado);
+                _usuarioRepository.AtualizarIdUrl(id, usuarioBuscado);
+                return Ok(usuarioBuscado);
             }
-            catch (Exception error)
+            catch (Exception erro)
             {
-                return BadRequest(error.Message);
+                return BadRequest(erro.Message);
             }
         }
 

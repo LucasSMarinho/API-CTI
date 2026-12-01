@@ -28,6 +28,12 @@ namespace NyvieDB.Repositories
                     usuarioUpt.Email = usuarioAtualizado.Email == "string" || usuarioAtualizado.Email == "" ? usuarioUpt.Email : usuarioAtualizado.Email;
                     usuarioUpt.Telefone = usuarioAtualizado.Telefone == "string" || usuarioAtualizado.Telefone == "" ? usuarioUpt.Telefone : usuarioAtualizado.Telefone;
                     usuarioUpt.Imagem = usuarioAtualizado.Imagem == "string" || usuarioAtualizado.Imagem == "" ? usuarioUpt.Imagem : usuarioAtualizado.Imagem;
+                    usuarioUpt.IdDepartamento = usuarioAtualizado.IdDepartamento == Guid.Empty ? usuarioUpt.IdDepartamento : usuarioAtualizado.IdDepartamento;
+                    usuarioUpt.IdCargo = usuarioAtualizado.IdCargo == Guid.Empty ? usuarioUpt.IdCargo : usuarioAtualizado.IdCargo;
+
+
+
+
                     _context.Usuarios.Update(usuarioUpt);
                     _context.SaveChanges();
                     return "Usuário atualizado com sucesso.";

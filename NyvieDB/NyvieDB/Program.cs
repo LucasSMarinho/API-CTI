@@ -127,6 +127,9 @@ if (app.Environment.IsDevelopment())
 app.UseStaticFiles();
 app.UseCors("CarsPolicy");
 
+app.UseAuthentication();
+app.UseAuthorization();
+
 //adiciona o mapeamento de Controllers
 app.MapControllers();
 

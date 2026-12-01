@@ -110,6 +110,15 @@ public class TicketController : ControllerBase
             if (!string.IsNullOrEmpty(ticketAtualizado.Descricao))
                 ticketBuscado.Descricao = ticketAtualizado.Descricao;
 
+            if (ticketAtualizado.IdStatusTicket != Guid.Empty)
+                ticketBuscado.IdStatusTicket = ticketAtualizado.IdStatusTicket;
+
+            if (ticketAtualizado.IdPrioridade != Guid.Empty)
+                ticketBuscado.IdPrioridade = ticketAtualizado.IdPrioridade;
+
+            if (ticketAtualizado.IdDepartamento != Guid.Empty)
+                ticketBuscado.IdDepartamento = ticketAtualizado.IdDepartamento;
+
             if (ticketAtualizado.Imagem != null && ticketAtualizado.Imagem.Length != 0)
             {
                 var pastaRelativa = "wwwroot/imagens";

@@ -1,3 +1,6 @@
 wwwroot\imagens\54c449c7-039f-44a1-8e43-9f86f121ac6c.png
 wwwroot\imagens\c0461d98-121c-4f90-8e95-0b22e2b62d9b.jpg
 wwwroot\imagens\ed6e60c5-ecb2-4976-bf14-1795437045a3.jpg
+wwwroot\imagens\48386735-ba66-4a1b-8f3e-95fb55d755bf.png
+wwwroot\imagens\b5d098d3-ac9c-4fdc-9952-8d91ecdb57e8.jpg
+wwwroot\imagens\7a7a8446-53e6-4dd5-abfb-2d67de705a8c.jpg
