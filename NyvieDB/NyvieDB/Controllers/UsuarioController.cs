@@ -4,6 +4,7 @@ using NyvieDB.DTO;
 using NyvieDB.Interfaces;
 using NyvieDB.Models;
 using NyvieDB.Repositories;
+using NyvieDB.Utils;
 using System.Net.Sockets;
 
 namespace NyvieDB.Controllers
@@ -100,8 +101,6 @@ namespace NyvieDB.Controllers
         [HttpPut("{id}")]
         public async Task<IActionResult> Put(Guid id, [FromForm] UsuarioDTOUpt usuario)
         {
-            if (string.IsNullOrEmpty(usuario.Nome))
-                return BadRequest("É obrigatório informar o nome de usuario");
 
             Usuario usuarioBuscado = _usuarioRepository.BuscarPorId(id);
 
@@ -146,24 +145,28 @@ namespace NyvieDB.Controllers
             if (!string.IsNullOrEmpty(usuario.Email))
                 usuarioBuscado.Email = usuario.Email;
 
-            if (!string.IsNullOrEmpty(usuario.Senha))
-                usuarioBuscado.Senha = usuario.Senha;
+            if (!string.IsNullOrEmpty(usuario.Senha) && usuario.Senha != "string")
+                usuarioBuscado.Senha = Criptografia.GerarHash(usuario.Senha)!;
 
             if (!string.IsNullOrEmpty(usuario.Telefone))
                 usuarioBuscado.Telefone = usuario.Telefone;
 
 
-            if (usuario.IdDepartamento != Guid.Empty)
-                usuarioBuscado.IdDepartamento = usuario.IdDepartamento;
+            if (usuario.IdDepartamento.HasValue && usuario.IdDepartamento.Value != Guid.Empty)
+                usuarioBuscado.IdDepartamento = usuario.IdDepartamento.Value;
 
-            if (usuario.IdCargo != Guid.Empty)
-                usuarioBuscado.IdCargo = usuario.IdCargo;
+            if (usuario.IdCargo.HasValue && usuario.IdCargo.Value != Guid.Empty)
+                usuarioBuscado.IdCargo = usuario.IdCargo.Value;
 
 
             try
             {
-                _usuarioRepository.AtualizarIdUrl(id, usuarioBuscado);
-                return Ok(usuarioBuscado);
+                string resultado = _usuarioRepository.AtualizarIdUrl(id, usuarioBuscado);
+
+                if (resultado.StartsWith("Erro"))
+                    return BadRequest(resultado);
+
+                return Ok(resultado);
             }
             catch (Exception erro)
             {

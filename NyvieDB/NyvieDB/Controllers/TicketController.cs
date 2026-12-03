@@ -110,6 +110,11 @@ public class TicketController : ControllerBase
             if (!string.IsNullOrEmpty(ticketAtualizado.Descricao))
                 ticketBuscado.Descricao = ticketAtualizado.Descricao;
 
+            if (!string.IsNullOrEmpty(ticketAtualizado.IdUsuario))
+            {
+                ticketBuscado.IdUsuario = ticketAtualizado.IdUsuario;
+            }
+
             if (ticketAtualizado.IdStatusTicket != Guid.Empty)
                 ticketBuscado.IdStatusTicket = ticketAtualizado.IdStatusTicket;
 
