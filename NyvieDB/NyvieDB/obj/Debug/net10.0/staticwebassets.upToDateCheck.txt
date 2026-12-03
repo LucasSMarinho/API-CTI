@@ -1,12 +1,12 @@
 wwwroot\imagens\2539de9c-d287-4c9b-a3a8-8a9b4f2d1601.png
 wwwroot\imagens\274a658c-da10-4c5c-8d55-c6fe16017461.jpg
 wwwroot\imagens\48386735-ba66-4a1b-8f3e-95fb55d755bf.png
+wwwroot\imagens\4fdf2920-60de-4e5b-9a34-0df0e73d81c8.jpg
 wwwroot\imagens\54c449c7-039f-44a1-8e43-9f86f121ac6c.png
 wwwroot\imagens\54e25309-a95c-4076-9228-aaae2349bcd4.png
 wwwroot\imagens\5f235c3c-106e-4e74-8531-817d843a0485.jpg
 wwwroot\imagens\b5d098d3-ac9c-4fdc-9952-8d91ecdb57e8.jpg
+wwwroot\imagens\beabdfe7-b871-4c22-b06c-1879cea1d24e.jpg
 wwwroot\imagens\c0461d98-121c-4f90-8e95-0b22e2b62d9b.jpg
 wwwroot\imagens\d33bb77a-2c5c-4d2f-86b4-73d944be6ecb.jpg
 wwwroot\imagens\ed6e60c5-ecb2-4976-bf14-1795437045a3.jpg
-wwwroot\imagens\4fdf2920-60de-4e5b-9a34-0df0e73d81c8.jpg
-wwwroot\imagens\beabdfe7-b871-4c22-b06c-1879cea1d24e.jpg

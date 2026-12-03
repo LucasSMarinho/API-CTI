@@ -888,59 +888,6 @@
               "type": "string",
               "format": "uuid"
             }
-          },
-          {
-            "name": "Nome",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Descricao",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "IdCliente",
-            "in": "query",
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          },
-          {
-            "name": "IdUsuario",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "IdStatusTicket",
-            "in": "query",
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          },
-          {
-            "name": "IdDepartamento",
-            "in": "query",
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          },
-          {
-            "name": "IdPrioridade",
-            "in": "query",
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
           }
         ],
         "requestBody": {
@@ -949,14 +896,60 @@
               "schema": {
                 "type": "object",
                 "properties": {
+                  "Nome": {
+                    "type": "string"
+                  },
+                  "Descricao": {
+                    "type": "string"
+                  },
                   "Imagem": {
                     "type": "string",
                     "format": "binary"
+                  },
+                  "IdCliente": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "IdUsuario": {
+                    "type": "string"
+                  },
+                  "IdStatusTicket": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "IdDepartamento": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "IdPrioridade": {
+                    "type": "string",
+                    "format": "uuid"
                   }
                 }
               },
               "encoding": {
+                "Nome": {
+                  "style": "form"
+                },
+                "Descricao": {
+                  "style": "form"
+                },
                 "Imagem": {
+                  "style": "form"
+                },
+                "IdCliente": {
+                  "style": "form"
+                },
+                "IdUsuario": {
+                  "style": "form"
+                },
+                "IdStatusTicket": {
+                  "style": "form"
+                },
+                "IdDepartamento": {
+                  "style": "form"
+                },
+                "IdPrioridade": {
                   "style": "form"
                 }
               }

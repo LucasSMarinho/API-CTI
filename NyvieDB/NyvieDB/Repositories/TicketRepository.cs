@@ -14,35 +14,55 @@ namespace NyvieDB.Repositories
             _context = context;
         }
 
+
         public string AtualizarIdUrl(Guid idTicket, Ticket ticketAtualizado)
         {
             try
             {
                 var ticketBuscado = _context.Tickets.Find(idTicket);
-                if (ticketBuscado != null)
-                {
-                    ticketBuscado.IdUsuario = ticketAtualizado.IdUsuario;
-                    ticketBuscado.IdDepartamento = ticketAtualizado.IdDepartamento;
-                    ticketBuscado.IdCliente = ticketAtualizado.IdCliente;
-                    ticketBuscado.IdPrioridade = ticketAtualizado.IdPrioridade;
-                    ticketBuscado.IdStatusTicket = ticketAtualizado.IdStatusTicket;
-                    ticketBuscado.Nome = ticketAtualizado.Nome;
-                    ticketBuscado.Descricao = ticketAtualizado.Descricao;
-                    _context.SaveChanges();
-                    return "Ticket atualizado com sucesso";
-                }
-                else
+
+                if (ticketBuscado == null)
                 {
                     return "Ticket não encontrado";
                 }
 
+                // Atualiza somente os campos informados
+                if (ticketAtualizado.IdUsuario != null)
+                    ticketBuscado.IdUsuario = ticketAtualizado.IdUsuario;
 
+                if (ticketAtualizado.IdDepartamento != null)
+                    ticketBuscado.IdDepartamento = ticketAtualizado.IdDepartamento;
+
+                if (ticketAtualizado.IdCliente != null)
+                    ticketBuscado.IdCliente = ticketAtualizado.IdCliente;
+
+                if (ticketAtualizado.IdPrioridade != null)
+                    ticketBuscado.IdPrioridade = ticketAtualizado.IdPrioridade;
+
+                if (ticketAtualizado.IdStatusTicket != null)
+                    ticketBuscado.IdStatusTicket = ticketAtualizado.IdStatusTicket;
+
+                if (!string.IsNullOrWhiteSpace(ticketAtualizado.Nome))
+                    ticketBuscado.Nome = ticketAtualizado.Nome;
+
+                if (!string.IsNullOrWhiteSpace(ticketAtualizado.Descricao))
+                    ticketBuscado.Descricao = ticketAtualizado.Descricao;
+
+                _context.SaveChanges();
+
+                return "Ticket atualizado com sucesso";
             }
             catch (Exception error)
             {
-                return ("Erro ao atualizar ticket" + error.Message);
+                var mensagem = error.InnerException?.Message ?? error.Message;
+
+                Console.WriteLine("ERRO AO ATUALIZAR TICKET:");
+                Console.WriteLine(error.ToString());
+
+                return "Erro ao atualizar ticket: " + mensagem;
             }
         }
+
 
         public Ticket BuscarPorId(Guid idTicket)
         {

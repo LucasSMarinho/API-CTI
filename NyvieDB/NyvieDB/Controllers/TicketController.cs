@@ -94,53 +94,82 @@ public class TicketController : ControllerBase
         }
     }
 
-    [HttpPut("{id}")]
 
-    public async Task<IActionResult> AtualizarIdUrl(Guid id, TicketDTOUpt ticketAtualizado)
+    [HttpPut("{id}")]
+    public async Task<IActionResult> AtualizarIdUrl(
+        Guid id,
+        [FromForm] TicketDTOUpt ticketAtualizado)
     {
         try
         {
             var ticketBuscado = _ticketRepository.BuscarPorId(id);
+
             if (ticketBuscado == null)
                 return NotFound("Ticket não encontrado");
 
-            if (!string.IsNullOrEmpty(ticketAtualizado.Nome))
-                ticketBuscado.Nome = ticketAtualizado.Nome;
-
-            if (!string.IsNullOrEmpty(ticketAtualizado.Descricao))
-                ticketBuscado.Descricao = ticketAtualizado.Descricao;
-
-            if (!string.IsNullOrEmpty(ticketAtualizado.IdUsuario))
-            {
+            // Atualizar usuário
+            if (!string.IsNullOrWhiteSpace(ticketAtualizado.IdUsuario))
                 ticketBuscado.IdUsuario = ticketAtualizado.IdUsuario;
+
+            // Atualizar status
+            if (ticketAtualizado.IdStatusTicket.HasValue &&
+                ticketAtualizado.IdStatusTicket.Value != Guid.Empty)
+            {
+                ticketBuscado.IdStatusTicket = ticketAtualizado.IdStatusTicket;
             }
 
-            if (ticketAtualizado.IdStatusTicket != Guid.Empty)
-                ticketBuscado.IdStatusTicket = ticketAtualizado.IdStatusTicket;
-
-            if (ticketAtualizado.IdPrioridade != Guid.Empty)
+            // Atualizar prioridade
+            if (ticketAtualizado.IdPrioridade.HasValue &&
+                ticketAtualizado.IdPrioridade.Value != Guid.Empty)
+            {
                 ticketBuscado.IdPrioridade = ticketAtualizado.IdPrioridade;
+            }
 
-            if (ticketAtualizado.IdDepartamento != Guid.Empty)
+            // Atualizar departamento
+            if (ticketAtualizado.IdDepartamento.HasValue &&
+                ticketAtualizado.IdDepartamento.Value != Guid.Empty)
+            {
                 ticketBuscado.IdDepartamento = ticketAtualizado.IdDepartamento;
+            }
 
-            if (ticketAtualizado.Imagem != null && ticketAtualizado.Imagem.Length != 0)
+            // Atualizar cliente
+            if (ticketAtualizado.IdCliente.HasValue &&
+                ticketAtualizado.IdCliente.Value != Guid.Empty)
+            {
+                ticketBuscado.IdCliente = ticketAtualizado.IdCliente;
+            }
+
+            // Atualizar nome
+            if (!string.IsNullOrWhiteSpace(ticketAtualizado.Nome))
+                ticketBuscado.Nome = ticketAtualizado.Nome;
+
+            // Atualizar descrição
+            if (!string.IsNullOrWhiteSpace(ticketAtualizado.Descricao))
+                ticketBuscado.Descricao = ticketAtualizado.Descricao;
+
+            // Atualizar imagem somente se uma nova for enviada
+            if (ticketAtualizado.Imagem != null &&
+                ticketAtualizado.Imagem.Length > 0)
             {
                 var pastaRelativa = "wwwroot/imagens";
-                var caminhoPasta = Path.Combine(Directory.GetCurrentDirectory(), pastaRelativa);
+                var caminhoPasta = Path.Combine(
+                    Directory.GetCurrentDirectory(),
+                    pastaRelativa
+                );
 
-                //Deleta arquivo antigo
-
-                if (!String.IsNullOrEmpty(ticketBuscado.Imagem))
+                if (!string.IsNullOrEmpty(ticketBuscado.Imagem))
                 {
-                    var caminhoAntigo = Path.Combine(caminhoPasta, ticketBuscado.Imagem);
+                    var caminhoAntigo = Path.Combine(
+                        caminhoPasta,
+                        ticketBuscado.Imagem
+                    );
+
                     if (System.IO.File.Exists(caminhoAntigo))
                         System.IO.File.Delete(caminhoAntigo);
                 }
 
                 var extensao = Path.GetExtension(ticketAtualizado.Imagem.FileName);
                 var nomeArquivo = $"{Guid.NewGuid()}{extensao}";
-
 
                 if (!Directory.Exists(caminhoPasta))
                     Directory.CreateDirectory(caminhoPasta);
@@ -155,22 +184,20 @@ public class TicketController : ControllerBase
                 ticketBuscado.Imagem = nomeArquivo;
             }
 
-            try
-            {
-                _ticketRepository.AtualizarIdUrl(id, ticketBuscado);
-                return NoContent();
-            }
-            catch (Exception error)
-            {
-                return BadRequest("Erro ao atualizar ticket" + error.Message);
-            }
+            var retorno = _ticketRepository.AtualizarIdUrl(id, ticketBuscado);
 
+            if (retorno != "Ticket atualizado com sucesso")
+                return BadRequest(retorno);
+
+            return NoContent();
         }
         catch (Exception error)
         {
-            return BadRequest(error.Message);
+            return BadRequest("Erro ao atualizar ticket: " + error.Message);
         }
     }
+
+
 
     [HttpDelete("{id}")]
     public IActionResult Delete(Guid id)
