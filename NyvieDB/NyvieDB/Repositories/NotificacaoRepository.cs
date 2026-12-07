@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿
+using Microsoft.EntityFrameworkCore;
 using NyvieDB.BdContext;
 using NyvieDB.DTO;
 using NyvieDB.Interfaces;
@@ -19,7 +20,11 @@ namespace NyvieDB.Repositories
         {
             try
             {
-                return _context.Notificacaos.Find(idNotificacao)!;
+                return _context.Notificacaos
+                    .Include(n => n.TipoNotificacao)
+                    .Include(n => n.IdTicketNavigation)
+                    .Include(n => n.IdUsuarioNavigation)
+                    .FirstOrDefault(n => n.IdNotificacao == idNotificacao)!;
             }
             catch
             {
@@ -33,6 +38,7 @@ namespace NyvieDB.Repositories
             {
                 _context.Notificacaos.Add(novaNotificacao);
                 _context.SaveChanges();
+
                 return "Notificação cadastrada com sucesso!";
             }
             catch
@@ -47,10 +53,11 @@ namespace NyvieDB.Repositories
             {
                 var notificacaoBuscada = _context.Notificacaos.Find(idNotificacao);
 
-                if(notificacaoBuscada != null)
+                if (notificacaoBuscada != null)
                 {
                     _context.Notificacaos.Remove(notificacaoBuscada);
                     _context.SaveChanges();
+
                     return "Notificação deletada com sucesso!";
                 }
                 else
@@ -60,7 +67,6 @@ namespace NyvieDB.Repositories
             }
             catch
             {
-
                 throw;
             }
         }
@@ -69,7 +75,14 @@ namespace NyvieDB.Repositories
         {
             try
             {
-                return _context.Notificacaos.Include(n => n.TipoNotificacao).OrderBy(n => n.IdTicket).OrderBy(n => n.IdUsuario).OrderBy(n => n.DataHora).ToList();
+                return _context.Notificacaos
+                    .Include(n => n.TipoNotificacao)
+                    .Include(n => n.IdTicketNavigation)
+                    .Include(n => n.IdUsuarioNavigation)
+                    .OrderBy(n => n.IdTicket)
+                    .ThenBy(n => n.IdUsuario)
+                    .ThenBy(n => n.DataHora)
+                    .ToList();
             }
             catch
             {

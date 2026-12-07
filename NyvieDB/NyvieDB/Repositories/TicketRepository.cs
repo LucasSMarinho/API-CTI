@@ -56,7 +56,7 @@ namespace NyvieDB.Repositories
             {
                 var mensagem = error.InnerException?.Message ?? error.Message;
 
-                Console.WriteLine("ERRO AO ATUALIZAR TICKET:");
+                Console.WriteLine("ERRO AO ATUALIZAR TICKET:"); 
                 Console.WriteLine(error.ToString());
 
                 return "Erro ao atualizar ticket: " + mensagem;
